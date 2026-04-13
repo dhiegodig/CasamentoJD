@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosso Casamento 💍</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f9f4;
+    color:#2e4d32;
+    text-align:center;
+}
+
+/* ===== PRIMEIRA PARTE COM AQUARELA ===== */
+.topo{
+    background-image:url("aquarela.jpg");
+    background-position:center 80px;
+    background-repeat:no-repeat;
+    background-size:contain;
+    padding:120px 20px;
+    position:relative;
+}
+
+.topo::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(255,255,255,0.40);
+}
+
+.topo-conteudo{
+    position:relative;
+    z-index:2;
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:10px;
+    color:#1b5e20;
+}
+
+.frase-topo{
+    font-size:18px;
+    margin-bottom:40px;
+}
+
+/* FOTOS */
+.foto-casal{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.foto-casal img{
+    width:280px;
+    height:360px;
+    object-fit:cover;
+    border-radius:15px;
+    border:4px solid #2e7d32;
+}
+
+/* COLUNAS */
+.colunas{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
+
+.coluna{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    width:220px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* MENSAGEM */
+.mensagem{
+    margin-top:50px;
+    max-width:700px;
+    margin-left:auto;
+    margin-right:auto;
+    font-size:18px;
+}
+
+/* ===== PRESENTES ===== */
+h2{
+    margin-top:60px;
+}
+
+.lista-presentes{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    padding:60px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.presente{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.img-presente{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.presente h3{
+    color:#2e7d32;
+    font-size:17px;
+}
+
+.valor{
+    font-size:20px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.botao{
+    display:block;
+    padding:12px;
+    background:#2e7d32;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    margin-top:10px;
+}
+
+.botao:hover{
+    background:#1b5e20;
+}
+
+/* ===== PAGAMENTO ===== */
+.pagamento{
+    background:white;
+    padding:60px 20px;
+}
+.qr-pix{
+    width:200px;
+    height:200px;
+}
+
+.pix-box{
+    background:#e8f5e9;
+    padding:20px;
+    border-radius:10px;
+    display:inline-block;
+    margin-top:15px;
+}
+
+footer{
+    padding:20px;
+    font-size:14px;
+    color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOPO COM AQUARELA -->
+<section class="topo">
+<div class="topo-conteudo">
+
+<h1>💍 Jaeli & Dhiego</h1>
+<p class="frase-topo">"Com a benção de Deus, unimos nossas vidas em um só proposito."</p>
+
+<div class="foto-casal">
+    <img src="imagensfoto1.jpg">
+    <img src="imagensfoto2.jpg">
+    <img src="imagensfoto3.jpg">
+</div>
+
+<div class="colunas">
+    <div class="coluna">
+        <h3>📅 Data</h3>
+        <p>25 de Julho de 2026</p>
+    </div>
+
+    <div class="coluna">
+        <h3>🕒 Horário</h3>
+        <p>18:30h</p>
+    </div>
+
+    <div class="coluna">
+        <h3>📍 Local</h3>
+        <p>Cerimonia na igreja Co-catedral São Francisco Chavier/
+        Recepção Chacará Paraiso</p>
+    </div>
+</div>
+
+<div class="mensagem">
+<h2>Uma mensagem especial 💌</h2>
+<p>
+Depois de tantas histórias, risadas e sonhos compartilhados,
+decidimos dar o nosso “sim” diante de Deus e das pessoas que amamos.
+Sua presença é o nosso maior presente,
+mas se desejar nos abençoar com um mimo,
+preparamos essa lista com carinho e bom humor 💚
+</p>
+</div>
+
+</div>
+</section>
+
+<h2>🎁 Lista de Presentes</h2>
+
+<section class="lista-presentes">
+
+<div class="presente"><img src="lenco.jpg" class="img-presente"><h3>😭 Lenço para não borrar a maquiagem</h3><div class="valor">R$ 120,00</div><a class="botao" href="#pagamento">Presentear</a></div>
+
+<div class="presente"><img src="viagem.jpg" class="img-presente"><h3>🙏 Deus tocou seu coração e resolveu ajudar na viagem</h3><div class="valor">R$ 500,00</div><a class="botao" href="#pagamento">Presentear</a></div>
+
+<div class="presente">
+    <img src="aluguel.jpg" class="img-presente">
+    <h3>🏠 Ajude os noivos a sair do aluguel</h3>
+    <div class="valor">R$ 850,00</div>
+    <a class="botao" href="#pagamento">Presentear</a>
+</div>
+
+<div class="presente"><img src="cabelo.jpg" class="img-presente"><h3>💇 Corte de cabelo do Noivo por 6 meses</h3><div class="valor">R$ 360,00</div><a class="botao" href="#pagamento">Presentear</a></div>
+
+<div class="presente"><img src="filhos.jpg" class="img-presente"><h3>👶 Cota pra perguntar quando o casal terá filho</h3><div class="valor">R$ 700,00</div><a class="botao" href="#pagamento">Presentear</a></div>
+
+<div class="presente"><img src="diadenoiva.jpg" class="img-presente"><h3>👰 Ajudinha no dia da Noiva</h3><div class="valor">R$ 290,00</div><a class="botao" href="#pagamento">Presentear</a></div>
+
+<div class="presente"><img src="julios.jpg" class="img-presente"><h3>😂 Só para dizer que não dei nada</h3><div class="valor">R$ 100,00</div><a class="botao" href="#pagamento">Presentear</a></div>
+
+<div class="presente"><img src="colinaria.jpg" class="img-presente"><h3>👨‍🍳 Curso de culinária para o Noivo</h3><div class="valor">R$ 150,00</div><a class="botao" href="#pagamento">Presentear</a></div>
+
+<div class="presente"><img src="academia.jpg" class="img-presente"><h3>🏋️ Mensalidade da academia para os noivos ficarem fortão</h3><div class="valor">R$ 220,00</div><a class="botao" href="#pagamento">Presentear</a></div>
+
+<div class="presente"><img src="errobuque.jpg" class="img-presente"><h3>💐 Taxa para noiva não jogar o buquê na direção da sua namorada</h3><div class="valor">R$ 300,00</div><a class="botao" href="#pagamento">Presentear</a></div>
+
+<div class="presente"><img src="coracao.jpg" class="img-presente"><h3>❤️ O valor é você que escolhe</h3><div class="valor">Você escolhe 💖</div><a class="botao" href="#pagamento">Presentear</a></div>
+<div class="presente">
+    <img src="razao.jpg" class="img-presente">
+    <h3>🛌 Um cobertor pra noiva estar sempre coberta de razão</h3>
+    <div class="valor">R$ 200,00</div>
+    <a class="botao" href="#pagamento">Presentear</a></div>
+<div class="presente">
+    <img src="terapiapc.jpg" class="img-presente">
+    <h3>🧠 Terapia pra Noiva pós festa</h3>
+    <div class="valor">R$ 600,00</div>
+    <a class="botao" href="#pagamento">Presentear</a>
+</div>
+<div class="presente">
+    <img src="romantico.jpg" class="img-presente">
+    <h3>🌹 Pro noivo continuar sendo romântico</h3>
+    <div class="valor">R$ 99,00</div>
+    <a class="botao" href="#pagamento">Presentear</a>
+</div>
+<div class="presente">
+    <img src="ansiedade.jpg" class="img-presente">
+    <h3>💊 Calmantes para o dia do casamento</h3>
+    <div class="valor">R$ 128,00</div>
+    <a class="botao" href="#pagamento">Presentear</a>
+</div>
+<div class="presente">
+    <img src="melhor.jpg" class="img-presente">
+    <h3>👑 Dei o melhor presente</h3>
+    <div class="valor">R$ 3.000,00</div>
+    <a class="botao" href="#pagamento">Presentear</a>
+</div>
+
+</section>
+<p class="frase-final">
+    Os valores acima são só sugestões, nos presenteiem com o que seu coração mandar! 💚
+</p>
+
+<section id="pagamento" class="pagamento">
+<h2>💳 Pagamento</h2>
+
+
+    <h3>💳 Pagamento via PIX</h3>
+
+    <img src="qrcode-pix.jpg" class="qr-pix">
+
+    <p>Escaneie o QR Code ou copie a chave:</p>
+
+    <div class="pix-box">
+        <strong>0fca4907-c88c-45ab-b073-bd61644043d9</strong>
+    </div>
+
+</div>
+
+
+<a class="botao" href="https://link.mercadopago.com.br/jaeliedhiego" target="_blank">
+    💳 Pagar com Cartão
+</a>
+
+<footer>
+Feito com 💚 para nosso grande dia
+</footer>
+
+</body>
+</html>
